@@ -33,7 +33,7 @@ Before running the bot, ensure you have the following installed:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/tarto-dev/end-of-life-bot.git
+   git clone https://github.com/claralicious/end-of-life-bot.git
    cd end-of-life-bot
    ```
 
