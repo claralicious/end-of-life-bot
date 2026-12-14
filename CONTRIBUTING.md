@@ -22,14 +22,14 @@ This project and everyone participating in it are governed by our [Code of Condu
 
 If you encounter a bug, please help us out by following these steps:
 
-1. Search the [issue tracker](https://github.com/tarto-dev/end-of-life-bot/issues) to check if the bug has already been reported.
+1. Search the [issue tracker](https://github.com/claralicious/end-of-life-bot/issues) to check if the bug has already been reported.
 2. If it hasn't been reported, create a new issue. Include a clear title and description, along with any relevant information or error messages.
 
 ### Requesting Features
 
 If you have a feature request, follow these steps:
 
-1. Check the [issue tracker](https://github.com/tarto-dev/end-of-life-bot/issues) to see if the feature has already been requested.
+1. Check the [issue tracker](https://github.com/claralicious/end-of-life-bot/issues) to see if the feature has already been requested.
 2. If it hasn't been requested, create a new issue. Provide a clear title and detailed description of the proposed feature.
 
 ### Pull Requests
